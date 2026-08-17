@@ -15,7 +15,7 @@ class Bank{
         this.balance = balance;
     }
 
-    void displayDetails(){
+    void displayBankDetails(){
         System.out.println("Bank Name: " +bankName);
     }
 
